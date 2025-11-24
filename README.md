@@ -40,7 +40,7 @@ A complete, production-ready multi-tenant SaaS platform for managing AI assistan
 ### 1. Clone or Download
 
 ```bash
-git clone https://github.com/yourusername/splash-llm.git
+git clone https://github.com/ahmedsaadawi13/splash-llm.git
 cd splash-llm
 ```
 
